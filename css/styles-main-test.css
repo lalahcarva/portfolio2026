@@ -31,7 +31,7 @@ body {
     background-color: #FEF8E9;
     overflow-x: hidden;
 
-    padding-top: 80px; 
+    padding-top: 80px; /* 👈 adjust if needed */
 }
 
 /* NAV */
@@ -80,17 +80,16 @@ body {
 .hero-text,
 .hero-image {
     flex: 1;
-    min-width: 380px;
+    min-width: 280px;
 }
 
 .hero-cursive {
-    font-family: "Cedarville Cursive", cursive;
-    font-size: 50px;
+    font-family: 'Arima', cursive;
+    font-size: 40px;
     color: #79211F;
     margin: 0;
 
     display: inline-block;
-    transform: rotate(-2deg); /* slight handwritten tilt */
 }
 
 .hero-cursive {
@@ -111,12 +110,10 @@ body {
 @keyframes writeIn {
     from {
         opacity: 0;
-        transform: translateY(10px) rotate(-2deg);
         filter: blur(2px);
     }
     to {
         opacity: 1;
-        transform: translateY(0) rotate(-2deg);
         filter: blur(0);
     }
 }
@@ -138,26 +135,16 @@ body {
     font-size: 120px;
     color: var(--dark-blue);
     margin: 0;
-    transform: rotate(-3 deg);
     font-family: "Poppins", sans-serif;
-    font-weight: 500;
-    margin-left: 100px;
-    font-style: italic;
+    font-weight: 600;
+    /*margin-left: 100px;*/
     white-space: nowrap; /* 👈 THIS FIXES YOUR ISSUE */
 }
 
-.title-main {
-    opacity: 0;
-    animation: writeIn 1.2s ease forwards;
-}
-
 .cursive-letter {
-    font-family: "Cedarville Cursive", cursive;
+    font-family: 'Arima', cursive;
     display: inline-block;
-    transform: rotate(-3deg);
-    font-size: 150px;
-        font-weight: 500;
-    font-style: normal;
+    font-size: 100px;
 }
 
 .tiny-space {
@@ -398,7 +385,7 @@ footer p {
     }
 
     .title-main {
-    font-size: 60px;
+    font-size: 50px;
 
 }
 
@@ -439,3 +426,4 @@ footer p {
         );
     }
 }
+
